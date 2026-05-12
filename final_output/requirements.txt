@@ -1,0 +1,15 @@
+# S7 In-Class Lab — Vision Foundation Models
+# CPU-only. Tested with Python 3.10 and 3.11.
+# Install with:   pip install -r requirements.txt
+#
+# Note: torch is the CPU build by default for these versions on most
+# platforms. If you have a GPU and want to keep it CPU-only for class,
+# you can install via:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+torch>=2.2,<3.0
+transformers>=4.40,<5.0
+Pillow>=10.0
+matplotlib>=3.7
+numpy>=1.24,<3.0
+huggingface_hub>=0.23
