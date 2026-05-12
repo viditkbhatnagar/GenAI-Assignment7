@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+sample_images/
+.ipynb_checkpoints/
+.DS_Store
+S7_submission.zip
